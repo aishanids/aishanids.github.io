@@ -47,12 +47,51 @@
 <p class="label">Python · Llama 2 · pandas</p>
 <h3><a href="https://github.com/aishanids/llm-support-ticket-classifier">LLM support ticket classifier <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
 <p>I tested six prompts on 21 support tickets. The model marked a Wi-Fi issue as minor but assigned a 72-hour window instead of 96. I’d let the model suggest severity and have code set the deadline.</p>
+<fieldset class="results">
+<legend>Classifier results</legend>
+<input type="radio" name="Classifier" id="categories" checked><label for="categories">Categories</label>
+<input type="radio" name="Classifier" id="severity"><label for="severity">Severity</label>
+<figure class="plot categories">
+<div class="bars" style="--total:21"><p class="label">First prompt · 21 tickets</p>
+<div class="meter"><span>Technical issues</span><span><b>12</b> · 57.1%</span><i aria-hidden="true" style="--count:12;--tone:#125746"></i></div>
+<div class="meter"><span>Data recovery</span><span><b>6</b> · 28.6%</span><i aria-hidden="true" style="--count:6;--tone:#187661"></i></div>
+<div class="meter"><span>Hardware issues</span><span><b>3</b> · 14.3%</span><i aria-hidden="true" style="--count:3;--tone:#339681"></i></div>
+</div>
+<figcaption>The first prompt classified 12 tickets as technical issues, twice as many as data recovery.</figcaption>
+<a class="textlink" href="images/ticket-categories.svg" aria-label="Open categories chart at full size">Full-size chart <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+</figure>
+<figure class="plot severity">
+<div class="bars" style="--total:21"><p class="label">Final prompt · 21 tickets</p>
+<div class="meter"><span>Critical</span><span><b>5</b> · 23.8%</span><i aria-hidden="true" style="--count:5;--tone:#a72e43"></i></div>
+<div class="meter"><span>Major</span><span><b>2</b> · 9.5%</span><i aria-hidden="true" style="--count:2;--tone:#cd562b"></i></div>
+<div class="meter"><span>Moderate</span><span><b>6</b> · 28.6%</span><i aria-hidden="true" style="--count:6;--tone:#ce8a24"></i></div>
+<div class="meter"><span>Minor</span><span><b>8</b> · 38.1%</span><i aria-hidden="true" style="--count:8;--tone:#35757d"></i></div>
+</div>
+<figcaption>The final prompt rated 7 of 21 tickets as critical or major. These are predictions, and the dataset has no verified severity labels.</figcaption>
+<a class="textlink" href="images/ticket-severity.svg" aria-label="Open severity chart at full size">Full-size chart <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+</figure>
+</fieldset>
 </article>
 <article>
 <div class="art food" aria-hidden="true"><div class="chart"><small>Mean delivery time</small><div>Weekdays <b>28.34 min</b></div><i></i><div>Weekends <b>22.47 min</b></div><i></i></div></div>
 <p class="label">Python · pandas · Seaborn</p>
 <h3><a href="https://github.com/aishanids/foodhub-data-analysis">FoodHub order analysis <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
 <p>Customers placed more orders on weekends, yet deliveries took 5.87 minutes longer on weekdays. I used order data to explore where customers spent time waiting, from preparation to delivery.</p>
+<fieldset class="results">
+<legend>FoodHub results</legend>
+<input type="radio" name="FoodHub" id="heatmap" checked><label for="heatmap">Correlations</label>
+<input type="radio" name="FoodHub" id="cuisines"><label for="cuisines">Order costs</label>
+<figure class="plot heatmap">
+<a class="graph" href="images/foodhub-heatmap.png"><img src="images/foodhub-heatmap.png" width="679" height="579" alt="Heatmap showing correlations of 0.042 between cost and preparation time, −0.03 between cost and delivery time, and 0.011 between preparation and delivery time." loading="lazy"></a>
+<figcaption>Preparation time and delivery time had a correlation of 0.011. A longer wait in the kitchen gave little indication of how long the delivery would take.</figcaption>
+<a class="textlink" href="images/foodhub-heatmap.png" aria-label="Open correlations chart at full size">Full-size chart <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+</figure>
+<figure class="plot cuisines">
+<a class="graph" href="images/order-cost-by-cuisine.png"><img src="images/order-cost-by-cuisine.png" width="890" height="1490" alt="Fourteen histograms of order cost by cuisine in three columns. American and Japanese orders have the tallest peaks." loading="lazy"></a>
+<figcaption>Each panel shows how many orders fell into each price range. The shared scale makes the difference in order volume across cuisines visible.</figcaption>
+<a class="textlink" href="images/order-cost-by-cuisine.png" aria-label="Open order costs chart at full size">Full-size chart <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+</figure>
+</fieldset>
 </article>
 </div></div></section>
 <section class="wrap block split" id="experience"><h2>Experience</h2>
