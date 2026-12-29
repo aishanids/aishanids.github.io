@@ -10,6 +10,8 @@ My portfolio brings together that work, my time at Charles Schwab, and two Pytho
 
 ## Featured projects
 
+[![Portfolio projects showing the support ticket category chart and the FoodHub correlation heatmap side by side](https://github.com/user-attachments/assets/8c86af3c-060e-4232-be06-0bfc65c2abdf)](https://aishanids.github.io/#projects)
+
 ### [LLM support ticket classifier](https://github.com/aishanids/llm-support-ticket-classifier)
 
 I tested six prompts on 21 support tickets. Llama 2 marked a Wi-Fi issue as minor but gave it a 72-hour response window. The rule for minor issues specified 96 hours. That mismatch is why I’d let the model suggest severity and use a lookup table to set the deadline.
