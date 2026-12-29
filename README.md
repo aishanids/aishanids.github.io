@@ -2,6 +2,8 @@
 
 [Visit my portfolio](https://aishanids.github.io/) · [Explore my projects](https://aishanids.github.io/#projects) · [Connect on LinkedIn](https://www.linkedin.com/in/aishani-de-sirkar-9222a7170/)
 
+[![Aishani De Sirkar’s portfolio homepage with an introduction to her AI engineering work and a portrait framed by a stone arch](https://github.com/user-attachments/assets/a2e6577c-76c6-4aeb-a4d1-8637a659489b)](https://aishanids.github.io/)
+
 Working on chat and voice systems at JPMorgan Chase left me with a question I’m exploring through AI engineering. **How does an agent know when to act, ask a follow-up question, or bring in a person?**
 
 My portfolio brings together that work, my time at Charles Schwab, and two Python projects. Each project starts with a finding you can explore in the original notebook.
